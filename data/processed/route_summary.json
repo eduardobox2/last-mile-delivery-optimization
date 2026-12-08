@@ -1,0 +1,10 @@
+{
+  "city": "sao paulo",
+  "n_stops": 80,
+  "n_vehicles_baseline": 5,
+  "n_vehicles_optimized": 5,
+  "vehicle_capacity": 16,
+  "baseline_km": 670.764,
+  "optimized_km": 367.746,
+  "savings_pct": 45.175054117394495
+}

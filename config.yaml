@@ -1,0 +1,39 @@
+seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  models: models
+  figures: reports/figures
+  sql: sql
+
+data:
+  # Archivos del dataset Olist (Kaggle: olistbr/brazilian-ecommerce)
+  kaggle_dataset: olistbr/brazilian-ecommerce
+  files:
+    orders: olist_orders_dataset.csv
+    customers: olist_customers_dataset.csv
+    sellers: olist_sellers_dataset.csv
+    items: olist_order_items_dataset.csv
+    geolocation: olist_geolocation_dataset.csv
+    products: olist_products_dataset.csv
+  max_delivery_days: 90
+
+model:
+  test_size: 0.2
+  params:
+    max_iter: 300
+    learning_rate: 0.06
+    max_leaf_nodes: 31
+    l2_regularization: 1.0
+  threshold: 0.6
+
+vrp:
+  city: sao paulo
+  n_stops: 80
+  n_vehicles: 6
+  vehicle_capacity: 16
+  time_limit_seconds: 15
+  # Depósito aproximado: centro de Sao Paulo
+  depot: {lat: -23.5505, lng: -46.6333}
