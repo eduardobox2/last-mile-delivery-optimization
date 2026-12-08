@@ -1,3 +1,5 @@
+# LINK PARA VER EL DASHBOARD https://last-mile-delivery-optimization-fg3lp33wsgdgiet2avz8mm.streamlit.app/
+
 # Entregas tardías en e-commerce: análisis, modelo y rutas
 
 Análisis de **95,891 pedidos reales** de Olist (Brasil, 2016-2018) para responder tres preguntas: dónde y cuándo se retrasan las entregas, si se pueden anticipar y cuánto se ahorra al ordenar mejor el reparto.
